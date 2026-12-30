@@ -1,0 +1,26 @@
+{
+  "name": "分子生物学 · 全英期末刷题自测",
+  "short_name": "分子刷题",
+  "description": "732 题全英刷题（含 150 道课程线上原题与2024回忆真题）+ 403 SRS 闪卡 + 考前锦囊 | 0!3专属整理",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F4EF",
+  "theme_color": "#141720",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
